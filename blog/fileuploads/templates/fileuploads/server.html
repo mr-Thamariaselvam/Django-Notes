@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Images Gallery</title>
+  </head>
+  <body>
+    {% for data in userdata %}
+    <p>{{data.username}}</p>
+    <img src="{{ data.file.url }}" alt="{{ data.username }}" />
+    <p>Path: {{ data.file.path }}</p>
+    <p>Size: {{ data.file.size }} bytes</p>
+    {% endfor %}
+  </body>
+</html>
